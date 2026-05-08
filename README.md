@@ -1,3 +1,19 @@
+# In this code i have mentioned the some things like api integration and make navar and alos a form for login and registration
+
+# And Show all stories on home page and press on the bookmarks button then this is added on bookmarked list also show on the bookmarks tab 
+
+# Without login user can not bookmarks process firstly login then bookmarked 
+
+# This project are running on this command locally 
+npm start 
+
+# Also deployed this project on netlify on this link plz check it https://celadon-druid-67ba16.netlify.app/
+
+
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
